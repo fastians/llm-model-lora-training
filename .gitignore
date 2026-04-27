@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Model weights and checkpoints
+outputs/checkpoints/
+outputs/merged_model/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Datasets (download on-the-fly)
+data/processed/
+data/raw/*.json
+!data/raw/sample_alpaca.json
+
+# Logs (keep tensorboard dir structure, not content)
+outputs/logs/tensorboard/
+wandb/
+
+# HuggingFace cache
+hf_cache/
+.cache/
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem

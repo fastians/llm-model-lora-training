@@ -1,0 +1,29 @@
+[project]
+name = "llm-lora-training"
+version = "0.1.0"
+description = "Qwen2-0.5B-Instruct LoRA/QLoRA fine-tuning — learning project"
+requires-python = ">=3.10"
+dependencies = [
+    "transformers>=4.40.0",
+    "peft>=0.10.0",
+    "trl>=0.8.6",
+    "accelerate>=0.27.0",
+    "datasets>=2.18.0",
+    "rouge-score>=0.1.2",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+gpu = ["torch>=2.1.0"]
+qlora = ["bitsandbytes>=0.42.0"]
+logging = ["tensorboard>=2.14.0", "wandb>=0.17.0"]
+all = ["llm-lora-training[gpu,qlora,logging]"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

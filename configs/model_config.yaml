@@ -1,0 +1,16 @@
+model_name: "Qwen/Qwen2-0.5B-Instruct"
+max_seq_length: 512
+torch_dtype: "bfloat16"   # bfloat16 is stable on T4/A100; use float16 only if bf16 unsupported
+device_map: "auto"
+
+# Quantization — leave both false for standard LoRA
+load_in_4bit: false   # set true for QLoRA (requires bitsandbytes)
+load_in_8bit: false
+
+# Generation defaults used for before/after inference
+generation:
+  max_new_tokens: 256
+  temperature: 0.7
+  top_p: 0.9
+  do_sample: true
+  repetition_penalty: 1.1

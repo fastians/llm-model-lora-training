@@ -1,0 +1,24 @@
+# LoRA configuration (default)
+mode: lora    # change to "qlora" to enable 4-bit quantization
+
+r: 8
+lora_alpha: 16      # rule of thumb: 2 × r
+lora_dropout: 0.1
+bias: "none"
+task_type: "CAUSAL_LM"
+
+# Qwen2 uses SwiGLU MLP — include all 7 projection layers
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj
+
+# QLoRA settings — only used when mode: qlora
+qlora:
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_compute_dtype: "bfloat16"
+  bnb_4bit_use_double_quant: true

@@ -1,0 +1,68 @@
+llm-lora-training/
+│
+├── README.md
+├── requirements.txt
+├── pyproject.toml
+├── .gitignore
+├── .env.example
+│
+├── configs/
+│   ├── model_config.yaml
+│   ├── training_config.yaml
+│   └── lora_config.yaml
+│
+├── data/
+│   ├── raw/
+│   │   └── dataset.json
+│   │
+│   ├── processed/
+│   │   └── train_dataset.json
+│   │
+│   └── scripts/
+│       └── prepare_dataset.py
+│
+├── models/
+│   └── README.md
+│
+├── src/
+│   ├── train.py
+│   ├── inference.py
+│   ├── evaluate.py
+│   │
+│   ├── dataset/
+│   │   └── loader.py
+│   │
+│   ├── trainer/
+│   │   └── trainer.py
+│   │
+│   ├── utils/
+│   │   ├── config.py
+│   │   └── logging.py
+│
+├── notebooks/
+│   └── experiment.ipynb
+│
+├── scripts/
+│   ├── train.sh
+│   ├── evaluate.sh
+│   └── inference.sh
+│
+├── outputs/
+│   ├── checkpoints/
+│   ├── logs/
+│   └── merged_model/
+│
+└── docker/
+    └── Dockerfile
+
+
+
+   Group     │                    Targets                    │                                                                           
+  ├──────────────┼───────────────────────────────────────────────┤
+  │ Setup        │ make install, make install-qlora, make data   │                                                                           
+  ├──────────────┼───────────────────────────────────────────────┤
+  │ Training     │ make train, make train-fast, make resume      │                                                                           
+  ├──────────────┼───────────────────────────────────────────────┤
+  │ Evaluation   │ make evaluate, make compare, make tensorboard │                                                                           
+  ├──────────────┼───────────────────────────────────────────────┤                                                                           
+  │ Housekeeping │ make clean, make clean-cache                 

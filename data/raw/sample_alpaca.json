@@ -1,0 +1,27 @@
+[
+  {
+    "instruction": "Give three tips for staying healthy.",
+    "input": "",
+    "output": "1. Eat a balanced diet with plenty of fruits, vegetables, whole grains, and lean proteins.\n2. Exercise regularly — aim for at least 30 minutes of moderate activity most days of the week.\n3. Get 7-9 hours of quality sleep each night to allow your body to recover and your mind to consolidate memories."
+  },
+  {
+    "instruction": "What are the three primary colors?",
+    "input": "",
+    "output": "The three primary colors are red, blue, and yellow. These colors cannot be created by mixing other colors together, but they can be combined to create secondary colors: red + blue = purple, red + yellow = orange, and blue + yellow = green."
+  },
+  {
+    "instruction": "Describe the structure of an atom.",
+    "input": "",
+    "output": "An atom consists of three types of subatomic particles:\n1. Protons — positively charged particles found in the nucleus.\n2. Neutrons — neutral particles also found in the nucleus, which add mass and help stabilize the atom.\n3. Electrons — negatively charged particles that orbit the nucleus in electron shells or energy levels.\nThe number of protons (atomic number) determines which element the atom is."
+  },
+  {
+    "instruction": "How can we reduce air pollution?",
+    "input": "",
+    "output": "There are several effective ways to reduce air pollution:\n1. Transition to renewable energy sources like solar, wind, and hydropower instead of burning fossil fuels.\n2. Use public transportation, carpooling, cycling, or electric vehicles to reduce vehicle emissions.\n3. Plant more trees and vegetation, which absorb CO2 and other pollutants.\n4. Implement stricter industrial emission regulations and encourage cleaner manufacturing processes.\n5. Reduce, reuse, and recycle to lower waste incineration."
+  },
+  {
+    "instruction": "Summarize the following text.",
+    "input": "The Internet of Things (IoT) refers to the network of physical devices, vehicles, appliances, and other objects embedded with sensors, software, and connectivity that enables them to collect and exchange data. IoT devices range from simple sensors to sophisticated industrial machinery. The technology allows objects to be controlled remotely across existing network infrastructure, creating opportunities for direct integration between the physical world and computer-based systems.",
+    "output": "The Internet of Things (IoT) is a network of physical objects embedded with sensors and connectivity that allows them to collect and share data. These devices range from simple sensors to complex industrial machines and can be remotely controlled over existing networks, bridging the physical and digital worlds."
+  }
+]
